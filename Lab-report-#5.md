@@ -24,7 +24,7 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab05/master/1.jpg)
 
 4. Open the arduino coding software. 
-5. Either attempt to code the software below or open the sample software for “Blink” in Arduino by clicking File > Examples > 0.1 Basics > Blink.
+5. Either attempt to code the software described on the website or open the sample software for “Blink” in Arduino by clicking File > Examples > 0.1 Basics > Blink.
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino. 
 7. Plug the Arduino board into the computer via the micro usb cord. 
 8. Upload the Arduino code to the Arduino Board by clicking the right arrow bubble. 
@@ -41,7 +41,7 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/2.jpg)
 
 4. Open the arduino coding software. 
-5. Either attempt to code the software below or open the sample software for “Analog Read Serial” in Arduino by clicking File > Examples > 0.1 Basics > AnalogReadSerial
+5. Either attempt to code the software described on the website or open the sample software for “Analog Read Serial” in Arduino by clicking File > Examples > 0.1 Basics > AnalogReadSerial
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
 7. Plug the Arduino Board into the computer via the micro usb cord. 
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
@@ -70,7 +70,7 @@ D. Complete testing by verifying that A1 is outputed in volts.
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/4.jpg)
 
 4. Open the arduino coding software. 
-5. Either attempt to code the software below or open the sample software for “Analog Read Serial” in Arduino by clicking File > Examples > 0.1 Basics > DigitalReadSerial
+5. Either attempt to code the software described on the website or open the sample software for “Analog Read Serial” in Arduino by clicking File > Examples > 0.1 Basics > DigitalReadSerial
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
 7. Plug the Arduino Board into the computer via the micro usb cord. 
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
@@ -101,7 +101,7 @@ D. Complete testing by verifying that A1 is outputed in volts.
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/6.jpg)
 
 4. Open the arduino coding software. 
-5. Code the software below so that analog in out serial runs. 
+5. Code the software described on the website so that analog in out serial runs. 
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
 7. Plug the Arduino Board into the computer via the micro usb cord. 
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
