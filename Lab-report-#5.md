@@ -25,6 +25,9 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 
 4. Open the arduino coding software. 
 5. Either attempt to code the software described on the website or open the sample software for “Blink” in Arduino by clicking File > Examples > 0.1 Basics > Blink.
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/Blink.png)
+
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino. 
 7. Plug the Arduino board into the computer via the micro usb cord. 
 8. Upload the Arduino code to the Arduino Board by clicking the right arrow bubble. 
@@ -42,6 +45,9 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 
 4. Open the arduino coding software. 
 5. Either attempt to code the software described on the website or open the sample software for “Analog Read Serial” in Arduino by clicking File > Examples > 0.1 Basics > AnalogReadSerial
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/Analog.png)
+
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
 7. Plug the Arduino Board into the computer via the micro usb cord. 
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
@@ -59,6 +65,8 @@ B. The first potentiometer is wired to A0, the second potentiometer needs to be 
 C. Within the code, code a sensorValue0 and a sensorValue1. Also Serial.println both values with A1 being the last print. 
 D. Complete testing by verifying that A1 is outputed in volts. 
 
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/Analog_Modified.png)
+
 * Digital Read Serial 
 1. Gather the Arduino Board, a 10k ohm resistor, a button, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the 5V power source is wired in series to the button which is wired in parallel to the D2 pin and the 10k ohm resistor which is in series to the ground.  
@@ -71,6 +79,9 @@ D. Complete testing by verifying that A1 is outputed in volts.
 
 4. Open the arduino coding software. 
 5. Either attempt to code the software described on the website or open the sample software for “Analog Read Serial” in Arduino by clicking File > Examples > 0.1 Basics > DigitalReadSerial
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/DigitalReadSerial.png)
+
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
 7. Plug the Arduino Board into the computer via the micro usb cord. 
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
@@ -85,6 +96,9 @@ D. Complete testing by verifying that A1 is outputed in volts.
 
 4. Open the arduino coding software. 
 5. Create a code to run the LED by the button. 
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/Blink_button.png)
+
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino. 
 7. Plug the Arduino Board into the computer via the micro usb cord. 
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
@@ -102,6 +116,9 @@ D. Complete testing by verifying that A1 is outputed in volts.
 
 4. Open the arduino coding software. 
 5. Code the software described on the website so that analog in out serial runs. 
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/AnalogInOutSerial.png)
+
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
 7. Plug the Arduino Board into the computer via the micro usb cord. 
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
