@@ -13,7 +13,7 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 * Potentiometer (x2)
 * Button 
 # Assembly Procedures
-# Disclaimer!: All codes were generated from Arduino.cc and then edited for clarity. Also all electrical schematics came from Arduino.cc
+Disclaimer!: All codes were generated from Arduino.cc and then edited for clarity. Also all electrical schematics came from Arduino.cc
 * Blink 
 1. Gather the Arduino Board, a LED, a 220 ohm resistor, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the D13 pin is wired in series to the 220 ohm resistor, the LED, and the Ground port. 
