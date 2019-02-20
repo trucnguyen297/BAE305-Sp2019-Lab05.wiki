@@ -13,6 +13,7 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 * Potentiometer (x2)
 * Button 
 # Assembly Procedures
+# Disclaimer!: All codes were generated from Arduino.cc and then edited for clarity. Also all electrical schematics came from Arduino.cc
 * Blink 
 1. Gather the Arduino Board, a LED, a 220 ohm resistor, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the D13 pin is wired in series to the 220 ohm resistor, the LED, and the Ground port. 
@@ -108,7 +109,7 @@ D. Complete testing by verifying that A1 is outputed in volts.
 1. Gather the Arduino Board, a 10k ohm potentiometer, a LED, a 220 ohm resistor, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the D9 pin is in series with the 220 ohm resistor, LED, and ground. Also, make sure that the 5V source is in series with the potentiometer which is in parallel with the A0 pin and the ground.  
 
-![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/AnalogInOutSerial.png)
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/AnalogInOutSerialCircuit.png)
 
 3. Check that the wiring is correct. 
 
