@@ -107,9 +107,9 @@ D. Complete testing by verifying that A1 is outputed in volts.
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
 9. Verify that the board is doing the task of Analog In Out Serial.
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+No test equipment was needed. All testing was verification that the code made the Arduino complete the task attempted. 
 # Test Procedures
-How did you test the system to get your results
+All the testing was verification that the code and wiring met the task set.
 # Test Results
 What are your results?
 # Discussion
