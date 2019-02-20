@@ -1,11 +1,17 @@
-# Lab 5 - 
+# Lab 5 - Microcontrollers 
 
 # By: Kayla Danicki and Truc Nguyen
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The goal of this lab was to learn the basics of microcontrollers and the basics of using them. Specifically, for this lab, we focused on the use of an Arduino, which is an open-source hardware platform. To do this, we utilized the Arduino website, www.arduino.cc, to complete the various tasks that are described below to assist us in learning the basics of the Arduino board.
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+* Arduino Board 
+* Micro USB Adapter Cord
+* Connector Wires
+* Bread Board 
+* LED 
+* Resistors with Values given below
+* Potentiometer (x2)
+* Button 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
