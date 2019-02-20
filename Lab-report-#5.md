@@ -16,8 +16,13 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 * Blink 
 1. Gather the Arduino Board, a LED, a 220 ohm resistor, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the D13 pin is wired in series to the 220 ohm resistor, the LED, and the Ground port. 
-[ insert blink photo 1 here]
+
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab05/master/Blink.png)
+
 3. Check that the wiring is correct.
+
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab05/master/1.jpg)
+
 4. Open the arduino coding software. 
 5. Either attempt to code the software below or open the sample software for “Blink” in Arduino by clicking File > Examples > 0.1 Basics > Blink.
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino. 
@@ -28,8 +33,13 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 * Analog Read Serial 
 1. Gather the Arduino Board, a 10k ohm potentiometer, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the 5V power source is wired in parallel to the potentiometer which is wired to the A0 pin and the ground. 
-[ insert analog read serial photo below]
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/AnalogRead.png)
+
 3. Check that the wiring is correct. 
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/2.jpg)
+
 4. Open the arduino coding software. 
 5. Either attempt to code the software below or open the sample software for “Analog Read Serial” in Arduino by clicking File > Examples > 0.1 Basics > AnalogReadSerial
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
