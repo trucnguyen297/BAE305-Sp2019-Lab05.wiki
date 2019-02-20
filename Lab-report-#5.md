@@ -62,8 +62,13 @@ D. Complete testing by verifying that A1 is outputed in volts.
 * Digital Read Serial 
 1. Gather the Arduino Board, a 10k ohm resistor, a button, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the 5V power source is wired in series to the button which is wired in parallel to the D2 pin and the 10k ohm resistor which is in series to the ground.  
-[ insert digital read serial photo below]
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/Digital%20Read.png)
+
 3. Check that the wiring is correct. 
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/4.jpg)
+
 4. Open the arduino coding software. 
 5. Either attempt to code the software below or open the sample software for “Analog Read Serial” in Arduino by clicking File > Examples > 0.1 Basics > DigitalReadSerial
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
@@ -75,6 +80,9 @@ D. Complete testing by verifying that A1 is outputed in volts.
 1. Gather the Arduino Board, a 10k ohm resistor, a button, connector wires, a LED, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire a setup where the button will run the LED. (HINT: you will need to wire setups, one for the button and one for the LED)
 3. Check that the wiring is correct. 
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/5.jpg)
+
 4. Open the arduino coding software. 
 5. Create a code to run the LED by the button. 
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino. 
@@ -85,8 +93,13 @@ D. Complete testing by verifying that A1 is outputed in volts.
 * Analog In Out Serial
 1. Gather the Arduino Board, a 10k ohm potentiometer, a LED, a 220 ohm resistor, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the D9 pin is in series with the 220 ohm resistor, LED, and ground. Also, make sure that the 5V source is in series with the potentiometer which is in parallel with the A0 pin and the ground.  
-[ insert analog read serial photo below]
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/AnalogInOutSerial.png)
+
 3. Check that the wiring is correct. 
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/6.jpg)
+
 4. Open the arduino coding software. 
 5. Code the software below so that analog in out serial runs. 
 6. Verify that your code you generated works by clicking the check mark bubble in Arduino.
