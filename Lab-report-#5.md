@@ -129,7 +129,7 @@ No test equipment was needed. All testing was verification that the code made th
 # Test Procedures
 All the testing was verification that the code and wiring met the task set.
 # Test Results
-What are your results?
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
