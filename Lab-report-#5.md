@@ -14,7 +14,7 @@ The goal of this lab was to learn the basics of microcontrollers and the basics 
 * Button 
 # Assembly Procedures
 Disclaimer!: All codes were generated from Arduino.cc and then edited for clarity. Also all electrical schematics came from Arduino.cc
-* Blink 
+* Part 2: Blink 
 1. Gather the Arduino Board, a LED, a 220 ohm resistor, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the D13 pin is wired in series to the 220 ohm resistor, the LED, and the Ground port. 
 
@@ -34,7 +34,7 @@ Disclaimer!: All codes were generated from Arduino.cc and then edited for clarit
 8. Upload the Arduino code to the Arduino Board by clicking the right arrow bubble. 
 9. Verify that the board is doing the task of Blinking.  
 
-* Analog Read Serial 
+* Part 3: Analog Read Serial 
 1. Gather the Arduino Board, a 10k ohm potentiometer, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the 5V power source is wired in parallel to the potentiometer which is wired to the A0 pin and the ground. 
 
@@ -54,7 +54,7 @@ Disclaimer!: All codes were generated from Arduino.cc and then edited for clarit
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
 9. Verify that the board is doing the task of Analog Read Serial.
 
-* Analog Read Serial Modify 
+* Part 4: Analog Read Serial Modify 
 1. Changing the output to voltage:
 
 Follow the steps previously described in the Analog Read Serial Section. Change the coding by modifying the values of your analog read. In order to get the output as voltage, change the sensorValue to a float instead of an integer. Also multiply the analog read by the total number of volts and divide by the count range. For example, a 5V source and a range of 0 to 1023 (1024 count. Ie. float sensorValue0 = analogRead(A0)*(5.0/1024.0)
@@ -68,7 +68,7 @@ D. Complete testing by verifying that A1 is outputed in volts.
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab05/blob/master/Analog_Modified.png)
 
-* Digital Read Serial 
+* Part 5: Digital Read Serial 
 1. Gather the Arduino Board, a 10k ohm resistor, a button, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the 5V power source is wired in series to the button which is wired in parallel to the D2 pin and the 10k ohm resistor which is in series to the ground.  
 
@@ -88,7 +88,7 @@ D. Complete testing by verifying that A1 is outputed in volts.
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
 9. Verify that the board is doing the task of Digital Read Serial.
 
-* Digital Read Serial to Control LED 
+* Part 6: Digital Read Serial to Control LED 
 1. Gather the Arduino Board, a 10k ohm resistor, a button, connector wires, a LED, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire a setup where the button will run the LED. (HINT: you will need to wire setups, one for the button and one for the LED)
 3. Check that the wiring is correct. 
@@ -105,7 +105,7 @@ D. Complete testing by verifying that A1 is outputed in volts.
 8. Upload the Arduino Code to the Arduino Board by clicking the right arrow bubble. 
 9. Verify that the Arduino board is working by seeing if you can control the LED via the button.  
 
-* Analog In Out Serial
+* Part 7: Analog In Out Serial
 1. Gather the Arduino Board, a 10k ohm potentiometer, a LED, a 220 ohm resistor, connector wires, breadboard, a laptop with the arduino software, and a micro USB adapter cord. 
 2. Wire the schematic below. Make sure that the D9 pin is in series with the 220 ohm resistor, LED, and ground. Also, make sure that the 5V source is in series with the potentiometer which is in parallel with the A0 pin and the ground.  
 
@@ -129,7 +129,21 @@ No test equipment was needed. All testing was verification that the code made th
 # Test Procedures
 All the testing was verification that the code and wiring met the task set.
 # Test Results
-The procedure of this lab was to building the circuit and run Arduino codes to light up the LED, 
+The outcome looked forward of this lab was to building the circuit and run Arduino codes to test these outcomes:
+
+Part 2: light up the LED.
+
+Part 3: the Arduino reads out from the center pin of potentionmeter while changing its resistance.
+
+Part 4: the Arduino reads out the voltage changing from 0V to 5V by changing the potentiometer's resistance.
+
+Part 5: the Arduino reads 1 if the button is pushed else 0.
+
+Part 6: combine the codes of part 2 and part 6 to see if the LED blinks while the button is pushed or not.
+
+Part 7: combine the codes of part 2 and part 3 to see if how the LED blinks while changing the potentiometer's resistance.
 # Discussion
+The basic codes that went with each circuits were provided from the website. Therefore, to run the program, we modified by changing variable names and adding appropriate code commands to get the expected outcomes (as stated at Result section). 
+The codes that we had difficulties while modifying them were part 6. For part 6, if and else statements were used to utilizing the blinking LED and button pushing. The purpose behind this if-else statement is that with the input of button pushed, the LED lights up, else the LED does not light up.
 
 
