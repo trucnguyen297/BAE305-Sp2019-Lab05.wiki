@@ -129,7 +129,7 @@ No test equipment was needed. All testing was verification that the code made th
 # Test Procedures
 All the testing was verification that the code and wiring met the task set.
 # Test Results
-
+The procedure of this lab was to building the circuit and run Arduino codes to light up the LED, 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+
 
