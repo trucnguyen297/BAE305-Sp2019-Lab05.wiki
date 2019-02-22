@@ -145,6 +145,8 @@ Part 7: combine the codes of part 2 and part 3 to see if how the LED blinks whil
 # Discussion
 The basic codes that went with each circuits were provided from the website. Therefore, to run the program, we modified by changing variable names and adding appropriate code commands to get the expected outcomes (as stated at Result section). 
 
+Each Arduino code for each circuit begins with the setup section. This setup section is where we initialize the base for upcoming commands to run the program. After the setup section comes along is the loop section where the conditions and commands are the main parts to output the expected results. The commands in loop section keep repeating until we stop the program.
+
 The codes that we had difficulties while modifying them were part 6. For part 6, if and else statements were used to utilizing the blinking LED and button pushing. The purpose behind this if-else statement is that with the input of button pushed, the LED lights up, else the LED does not light up.
 
 
